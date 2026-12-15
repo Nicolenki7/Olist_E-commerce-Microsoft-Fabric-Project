@@ -102,7 +102,7 @@ Features Power Query M ETL, manual state translation with geocoding, Portuguese�
 | Metric | Value |
 | :--- | :--- |
 | **Data Source** | Olist Brazilian E-commerce (public dataset) |
-| **Orders in dataset (total)** | 99,441 || **Orders analysed** | 98,199 |
+| **Orders** | 99,441 in dataset (total) · 98,199 analysed |
 | **Gross merchandise value** | R$ 13.49 M |
 | **Freight share of order value** | 16.6% |
 | **Monthly series** | 24 months (2016–2018, both ends partial) |

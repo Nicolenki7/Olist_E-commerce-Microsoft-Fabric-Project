@@ -11,13 +11,13 @@
 
 ## 📊 Interactive report
 
-**[Open the interactive report →](https://nicolenki7.github.io/Olist_E-commerce-Microsoft-Fabric-Project/report.html)** — monthly revenue, freight share and order status, rebuilt from the CSVs in `data/`.
+**[Open the interactive report →](https://work-hub-data-ops.pages.dev/olist/)** — monthly revenue, freight share and order status, rebuilt from the CSVs in `data/`.
 
 ---
 
 ## 📋 Overview
 
-Complete data engineering solution for **Olist** (major Brazilian e-commerce platform) transforming raw transactional data into actionable insights on revenue performance, geographical distribution, and supply chain efficiency.
+BI/data-engineering case study on the public **Olist** dataset (99,441 orders in the dataset, 98,199 analysed) transforming raw transactional data into actionable insights on revenue performance, geographical distribution, and supply chain efficiency.
 
 Features Power Query M ETL, manual state translation with geocoding, Portuguese→English category mapping, and Fact/Dimension modeling for comprehensive BI analytics.
 
@@ -36,7 +36,7 @@ Features Power Query M ETL, manual state translation with geocoding, Portuguese�
 
 | Category | Technologies |
 | :--- | :--- |
-| **Platform** | Microsoft Fabric |
+| **Platform** | Microsoft Fabric (reference architecture, DP-600; Fabric trial expired) — current stack: DuckDB · Python · SQL · GitHub Actions |
 | **ETL** | Power Query M, Dataflows Gen2 |
 | **Data Modeling** | Star Schema (Fact/Dimensions) |
 | **Data Storage** | OneLake, Delta Lake |
@@ -102,7 +102,7 @@ Features Power Query M ETL, manual state translation with geocoding, Portuguese�
 | Metric | Value |
 | :--- | :--- |
 | **Data Source** | Olist Brazilian E-commerce (public dataset) |
-| **Orders analysed** | 98,199 |
+| **Orders in dataset (total)** | 99,441 || **Orders analysed** | 98,199 |
 | **Gross merchandise value** | R$ 13.49 M |
 | **Freight share of order value** | 16.6% |
 | **Monthly series** | 24 months (2016–2018, both ends partial) |
@@ -131,7 +131,7 @@ Olist_E-commerce-Microsoft-Fabric-Project/
 ## 🔧 Setup & Installation
 
 ### Prerequisites
-- Microsoft Fabric capacity (F32 or higher)
+- Microsoft Fabric was the reference architecture (DP-600); Fabric trial expired, so there is no live Fabric workspace — current stack: DuckDB · Python · SQL · GitHub Actions
 - Power BI Desktop (latest version)
 - Fabric workspace permissions
 
@@ -212,8 +212,8 @@ python src/build_report.py     # writes docs/report.html
 | Resource | URL |
 | :--- | :--- |
 | **Repository** | https://github.com/Nicolenki7/Olist_E-commerce-Microsoft-Fabric-Project |
-| **Interactive report** | https://nicolenki7.github.io/Olist_E-commerce-Microsoft-Fabric-Project/report.html |
-| **Live Dashboard** | [View in Fabric](https://app.fabric.microsoft.com/links/f5-BZT6Z_l) |
+| **Interactive report** | https://work-hub-data-ops.pages.dev/olist/ |
+| **Work Hub dashboard** | [Olist on Work Hub](https://work-hub-data-ops.pages.dev/olist/) |
 | **Dataset** | [Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) |
 
 ---
@@ -222,7 +222,7 @@ python src/build_report.py     # writes docs/report.html
 
 Solución completa de ingeniería de datos para **Olist** (plataforma brasileña de e-commerce) transformando datos transaccionales en insights sobre rendimiento de ingresos, distribución geográfica y eficiencia de supply chain.
 
-Incluye ETL con **Power Query M**, traducción Portugués→Inglés, mapeo de categorías, geocodificación manual por ZIP, y modelado Fact/Dimension para análisis BI comprehensivo. El informe interactivo resume **98.199 pedidos**, **13,49 M R$** de valor bruto y un flete que representa el **16,6 %** del valor de los pedidos, con 2016 y 2018 incompletos.
+Incluye ETL con **Power Query M**, traducción Portugués→Inglés, mapeo de categorías, geocodificación manual por ZIP, y modelado Fact/Dimension para análisis BI comprehensivo. El informe interactivo resume **99.441 pedidos en el dataset, 98.199 analizados**, **13,49 M R$** de valor bruto y un flete que representa el **16,6 %** del valor de los pedidos, con 2016 y 2018 incompletos.
 
 ---
 
@@ -234,9 +234,13 @@ MIT License — Feel free to fork, modify, and use for personal or commercial pr
 
 ## 👤 Author
 
-**Nicolás Zalazar** | Data Analyst · Aspiring Data Engineer · Mallorca, Spain
+**Nicolás Zalazar** | BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI · Felanitx · remote Spain/EU
 
 - GitHub: [@Nicolenki7](https://github.com/Nicolenki7)
 - LinkedIn: [nicolas-zalazar-63340923a](https://www.linkedin.com/in/nicolas-zalazar-63340923a)
 - Portfolio: [nicolenki7.github.io/Portfolio](https://nicolenki7.github.io/Portfolio/)
 - Email: zalazarn046@gmail.com
+
+---
+**Nicolás Zalazar — BI/Data Engineering · Microsoft Fabric DP-600 (to Feb 2028) · SQL Python Power BI**
+Felanitx · remote Spain/EU · [Work Hub · Olist](https://work-hub-data-ops.pages.dev/olist/) · [Portfolio](https://nicolenki7.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/nicolas-zalazar-63340923a) · zalazarn046@gmail.com

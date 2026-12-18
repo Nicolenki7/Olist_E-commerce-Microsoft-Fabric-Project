@@ -1,0 +1,52 @@
+version: 2
+models:
+  - name: stg_orders
+    description: "Pedidos Olist, grano 1 fila por pedido."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: order_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: [delivered, shipped, canceled, unavailable, invoiced, processing, created, approved]
+  - name: stg_order_items
+    description: "Líneas de pedido, grano order_id + order_item_id."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id
+      - name: price
+        tests: [not_null]
+  - name: stg_order_payments
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id
+  - name: int_order_amounts
+    description: "Importes agregados al grano pedido antes de unir líneas y pagos."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+  - name: fct_orders
+    description: "Mart de pedidos con región; grano 1 fila por pedido."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: region
+        tests:
+          - accepted_values:
+              arguments:
+                values: [Sudeste, Sur, Nordeste, Centro-Oeste, Norte]
+  - name: mart_monthly_revenue
+    columns:
+      - name: purchase_month
+        tests: [unique, not_null]

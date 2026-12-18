@@ -36,7 +36,7 @@ Features Power Query M ETL, manual state translation with geocoding, Portuguese�
 
 | Category | Technologies |
 | :--- | :--- |
-| **Platform** | Microsoft Fabric (reference architecture, DP-600; Fabric trial expired) — current stack: DuckDB · Python · SQL · GitHub Actions |
+| **Platform** | Microsoft Fabric (reference architecture, DP-600; Fabric trial expired) — current stack: DuckDB · Python · SQL · dbt-duckdb (dbt/: 9 models, 17 tests) · GitHub Actions |
 | **ETL** | Power Query M, Dataflows Gen2 |
 | **Data Modeling** | Star Schema (Fact/Dimensions) |
 | **Data Storage** | OneLake, Delta Lake |
@@ -131,7 +131,7 @@ Olist_E-commerce-Microsoft-Fabric-Project/
 ## 🔧 Setup & Installation
 
 ### Prerequisites
-- Microsoft Fabric was the reference architecture (DP-600); Fabric trial expired, so there is no live Fabric workspace — current stack: DuckDB · Python · SQL · GitHub Actions
+- Microsoft Fabric was the reference architecture (DP-600); Fabric trial expired, so there is no live Fabric workspace — current stack: DuckDB · Python · SQL · dbt-duckdb (dbt/: 9 models, 17 tests) · GitHub Actions
 - Power BI Desktop (latest version)
 - Fabric workspace permissions
 
